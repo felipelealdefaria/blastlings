@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLASTLINGS - Trials of Impact</title>
+  <style>
+    /* Reset and center the game canvas */
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #2D1B0A; /* Dark desert brown */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: 'Courier New', monospace;
+      color: #FFCC44; /* Desert gold */
+    }
+    
+    /* Game container */
+    #game-container {
+      text-align: center;
+    }
+    
+    /* Pixel-perfect scaling */
+    canvas {
+      image-rendering: pixelated;
+      image-rendering: -moz-crisp-edges;
+      image-rendering: crisp-edges;
+      border: 3px solid #AA7744; /* Rusty metal border */
+      background: #D4B896; /* Desert sky */
+      box-shadow: 0 0 20px rgba(170, 119, 68, 0.3);
+    }
+    
+    /* Game info */
+    .info {
+      margin-top: 15px;
+      font-size: 12px;
+      color: #DDAA66;
+    }
+    
+    h1 {
+      color: #FFCC44;
+      text-shadow: 2px 2px 4px #000;
+      font-size: 2.5em;
+      margin: 10px 0;
+      letter-spacing: 3px;
+    }
+    
+    p {
+      color: #DDAA66;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <div id="game-container">
+    <h1>⚡ BLASTLINGS</h1>
+    <p>Tiny heroes. Massive blasts.</p>
+    <p>Trials of Impact • Desert World Combat</p>
+    
+    <!-- Phaser will inject the canvas here -->
+    <div id="game"></div>
+    
+    <div class="info">
+      <p>WASD: Position/Aim • Q/E: Ordnance • Shift/Ctrl: Power • Space: Impact!</p>
+      <p>Precision Artillery Combat in the ruins of Pebblia</p>
+    </div>
+  </div>
+  
+  <!-- Load our TypeScript game -->
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
